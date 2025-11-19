@@ -1,6 +1,10 @@
-let number = parseInt(prompt( " enter a number:"));
-if  (number % 2==0){
-    console.log( number+ "is even.");
+let number = 3833;
+
+function oddEven(){
+    if(number %2 == 0){
+        console.log("It is even number")
     } else {
-        console.log(number = " is odd.");
+        console.log("It is odd number")
     }
+}
+console.log(oddEven())
